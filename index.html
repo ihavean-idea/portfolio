@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ranveer Hajari · CS &amp; AI Portfolio</title>
+  <meta name="description" content="Ranveer Hajari — B.Tech CS &amp; AI at IIIT Lucknow. Automated Python software repair (RepoPilot), time-series forecasting (TrafficCast), and live open-source PR tracker.">
+  <meta property="og:title" content="Ranveer Hajari · CS &amp; AI Portfolio">
+  <meta property="og:description" content="Interactive portfolio featuring live GitHub PR status tracking, benchmarks, and repair demos.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%230b1915'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23bcf878' font-family='system-ui,sans-serif' font-weight='800' font-size='16'%3ERH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="monogram" aria-hidden="true">RH</span>
+        <span>Ranveer Hajari</span>
+      </a>
+      <div class="nav-links">
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#open-source" data-nav="open-source">Open Source</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#achievements" data-nav="achievements">Achievements</a>
+        <button id="cmdBtn" class="icon-btn cmd-trigger" type="button" title="Command palette (Cmd/Ctrl+K)" aria-label="Open command palette">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span class="kbd">⌘K</span>
+        </button>
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle dark/light theme" aria-label="Toggle color theme">
+          <span id="themeIcon" aria-hidden="true">☀</span>
+        </button>
+        <a class="nav-cta" href="https://github.com/ihavean-idea" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- Hero + Interactive Repair Terminal -->
+    <section class="hero-grid">
+      <div class="hero">
+        <div class="status-pill">
+          <span class="pulse" aria-hidden="true"></span>
+          IIIT Lucknow · B.Tech CS &amp; AI ’29 · CGPA 9.3
+        </div>
+        <h1>Building <span class="gradient-text">verified</span> ML &amp; software repair tools.</h1>
+        <p class="lead">
+          I'm <strong>Ranveer Hajari</strong>. I build automated Python bug-repair systems, time-series forecasting apps, and open-source fixes — focused on proving <em>when</em> a model's output is worth trusting.
+        </p>
+        <div class="social-row">
+          <button id="copyEmailBtn" class="btn primary" type="button" data-email="ranveerhajariwork@gmail.com">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            Copy Email
+          </button>
+          <a class="btn secondary" href="https://github.com/ihavean-idea" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+            GitHub
+          </a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/ranveer-hajari/" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn secondary" href="https://codeforces.com/profile/ranveerhajari" target="_blank" rel="noopener">CF · 1282</a>
+          <a class="btn secondary" href="https://www.codechef.com/users/ranveer_hajari" target="_blank" rel="noopener">CC · 1543</a>
+        </div>
+      </div>
+
+      <!-- Interactive Mini Repair Terminal -->
+      <aside class="demo-terminal card" aria-label="Interactive RepoPilot repair walkthrough">
+        <div class="term-head">
+          <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="term-title">repopilot · interactive trace</span>
+          <div class="term-tabs" role="tablist">
+            <button class="term-tab active" data-demo="84774" type="button">#84774</button>
+            <button class="term-tab" data-demo="51860" type="button">#51860</button>
+          </div>
+        </div>
+        <div class="term-steps" id="termSteps">
+          <button data-step="0" class="active" type="button">1 Reproduce</button>
+          <button data-step="1" type="button">2 Locate</button>
+          <button data-step="2" type="button">3 Edit</button>
+          <button data-step="3" type="button">4 Verify</button>
+        </div>
+        <pre id="termCode" class="term-code" aria-live="polite"></pre>
+        <div class="term-foot">
+          <span id="termVerdict" class="badge open">Ready</span>
+          <div class="term-controls">
+            <button id="termNext" class="term-btn" type="button">Next step →</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Highlight Strip -->
+    <section class="highlights reveal" aria-label="Key highlights">
+      <div class="hl-item"><strong class="counter" data-target="14" data-suffix="/17">14/17</strong><span>RepoPilot v4 dev rule fixes</span></div>
+      <div class="hl-item"><strong class="counter" data-target="5" data-suffix="/7">5/7</strong><span>Frozen held-out suite</span></div>
+      <div class="hl-item"><strong class="counter" data-target="33" data-suffix="/36">33/36</strong><span>TrafficCast vs. baseline</span></div>
+      <div class="hl-item"><strong id="hlPrCount">—</strong><span>Live external OSS PRs</span></div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section reveal">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Selected work</div>
+          <h2>Featured Projects</h2>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="card project-card interactive-card">
+          <div class="spread">
+            <div>
+              <h3>RepoPilot</h3>
+              <p class="stack">Python · Pyodide (WASM) · Ollama · AST · JS · GitHub Actions</p>
+            </div>
+            <div class="card-links">
+              <a class="chip-link" href="https://repopilot-aii.vercel.app/" target="_blank" rel="noopener">Live Demo ↗</a>
+              <a class="chip-link" href="https://github.com/ihavean-idea/RepoPilot" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+          <p class="card-desc">
+            Dual-runtime Python bug-repair assistant (local dashboard + static in-browser Pyodide worker) that traces failing <code>unittest</code> runs, restricts patches to AST expression sites, and gates diffs on unchanged test/skip inventories.
+          </p>
+          <div class="bench-bars">
+            <div class="bbar">
+              <div class="bbar-label"><span>Frozen v3 rules</span><strong>10 / 17 (58.8%)</strong></div>
+              <div class="bbar-track"><i data-width="58.8%"></i></div>
+            </div>
+            <div class="bbar">
+              <div class="bbar-label"><span>v4 dev rules (2.1× faster hybrid)</span><strong>14 / 17 (82.4%)</strong></div>
+              <div class="bbar-track accent"><i data-width="82.4%"></i></div>
+            </div>
+            <div class="bbar">
+              <div class="bbar-label"><span>v4 frozen held-out (0 model calls)</span><strong>5 / 7 (71.4%)</strong></div>
+              <div class="bbar-track"><i data-width="71.4%"></i></div>
+            </div>
+          </div>
+          <div class="sub-links">
+            <a href="https://repopilot-aii.vercel.app/#replay/84774/1" target="_blank" rel="noopener">Passing replay</a>
+            <a href="https://repopilot-aii.vercel.app/#replay/51860/4" target="_blank" rel="noopener">Withheld replay</a>
+            <a href="https://github.com/ihavean-idea/RepoPilot/blob/main/benchmarks/HYBRID-V3-AND-V4.md" target="_blank" rel="noopener">Benchmark report</a>
+          </div>
+          <p class="honesty-note">
+            Strict attribution: live <code>qwen3.5:9b</code> added 0/7 wins on v3 and 0/3 on v4 (0 timeouts) — proving rules-first routing beats calling the model on settled cases.
+          </p>
+        </article>
+
+        <article class="card project-card interactive-card">
+          <div class="spread">
+            <div>
+              <h3>TrafficCast</h3>
+              <p class="stack">JavaScript · Time-Series Forecasting · CSV · Vercel</p>
+            </div>
+            <div class="card-links">
+              <a class="chip-link" href="https://trafficcast-ml.vercel.app/" target="_blank" rel="noopener">Live Demo ↗</a>
+              <a class="chip-link" href="https://github.com/ihavean-idea/trafficcast" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+          <p class="card-desc">
+            Interactive browser forecasting app predicting 7-day traffic from Wikipedia pageviews or local CSV uploads. Trains and evaluates four forecasting methods client-side with reproducible benchmarks and article-specific CSV exports.
+          </p>
+          <div class="bench-bars">
+            <div class="bbar">
+              <div class="bbar-label"><span>Ridge beat weekly baseline</span><strong>33 / 36 (91.7%)</strong></div>
+              <div class="bbar-track accent"><i data-width="91.7%"></i></div>
+            </div>
+            <div class="bbar">
+              <div class="bbar-label"><span>Client-side models evaluated</span><strong>4 methods</strong></div>
+              <div class="bbar-track"><i data-width="100%"></i></div>
+            </div>
+            <div class="bbar">
+              <div class="bbar-label"><span>Best overall MAE</span><strong>Boosted trees</strong></div>
+              <div class="bbar-track"><i data-width="88%"></i></div>
+            </div>
+          </div>
+          <div class="sub-links">
+            <a href="https://github.com/ihavean-idea/trafficcast#reproduce-the-benchmark" target="_blank" rel="noopener">Reproduce benchmark</a>
+            <a href="https://trafficcast-ml.vercel.app/" target="_blank" rel="noopener">Try with Wikipedia data</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Live Open Source Contributions -->
+    <section id="open-source" class="section reveal">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Live from GitHub API</div>
+          <h2>Open-Source Contributions</h2>
+          <p class="section-sub">
+            Auto-syncs every external pull request by <code>@ihavean-idea</code>. New PRs appear automatically and badges flip from <strong>Open</strong> to <strong>Merged</strong> the moment a maintainer merges them.
+          </p>
+        </div>
+        <button id="refreshPrs" class="btn secondary" type="button">↻ Refresh live</button>
+      </div>
+
+      <div class="card oss-card">
+        <div class="status-meter" aria-label="Pull request status distribution">
+          <i id="meterMerged" class="m-merged" style="width:0%"></i>
+          <i id="meterOpen" class="m-open" style="width:100%"></i>
+          <i id="meterClosed" class="m-closed" style="width:0%"></i>
+        </div>
+
+        <div class="oss-toolbar">
+          <div class="filter-group" role="tablist" aria-label="Filter pull requests by status">
+            <button class="filter-btn active" data-filter="all" type="button">All <span id="countAll">0</span></button>
+            <button class="filter-btn" data-filter="merged" type="button">Merged <span id="countMerged">0</span></button>
+            <button class="filter-btn" data-filter="open" type="button">Open <span id="countOpen">0</span></button>
+            <button class="filter-btn" data-filter="closed" type="button">Closed <span id="countClosed">0</span></button>
+          </div>
+          <small id="syncStatus" class="sync-status" role="status">Loading pull requests…</small>
+        </div>
+
+        <div id="repoFilters" class="repo-filters" aria-label="Filter pull requests by repository"></div>
+
+        <ul id="prList" class="pr-list" aria-live="polite"></ul>
+
+        <div class="oss-extra">
+          <span class="badge branch">Fork Branch</span>
+          <a href="https://github.com/ihavean-idea/VeQ/tree/fix/euclidean-nan-gradient" target="_blank" rel="noopener">
+            <strong>lvlanson/VeQ#95</strong> — Fix <code>nan</code> gradient in <code>EuclideanDistance</code> at zero distance
+          </a>
+          <small class="muted">Verified w/ pytest, gradcheck &amp; ruff · collaborator-only PRs</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section reveal">
+      <div class="eyebrow">Toolbox</div>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <article class="card skill-card interactive-card">
+          <h3>Languages</h3>
+          <div class="tags"><span>Python</span><span>C++</span><span>JavaScript</span><span>HTML/CSS</span></div>
+        </article>
+        <article class="card skill-card interactive-card">
+          <h3>ML &amp; Data</h3>
+          <div class="tags"><span>PyTorch</span><span>scikit-learn</span><span>pandas</span><span>NumPy</span><span>SciPy</span><span>Time-Series</span><span>AST Analysis</span></div>
+        </article>
+        <article class="card skill-card interactive-card">
+          <h3>Tools &amp; Systems</h3>
+          <div class="tags"><span>Git</span><span>GitHub Actions</span><span>Pyodide</span><span>Ollama</span><span>pytest</span><span>unittest</span><span>jsdom</span><span>Ruff</span><span>Vercel</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Achievements & Leadership -->
+    <section id="achievements" class="section reveal">
+      <div class="eyebrow">Beyond code</div>
+      <h2>Achievements &amp; Leadership</h2>
+      <div class="ach-grid">
+        <article class="card ach-card interactive-card">
+          <h3>Competitive Programming</h3>
+          <p><strong>Codeforces 1282</strong> (<a href="https://codeforces.com/profile/ranveerhajari" target="_blank" rel="noopener">ranveerhajari</a>) · <strong>CodeChef 1543</strong> (<a href="https://www.codechef.com/users/ranveer_hajari" target="_blank" rel="noopener">ranveer_hajari</a>).</p>
+        </article>
+        <article class="card ach-card interactive-card">
+          <h3>2nd Place · CBSE Nationals</h3>
+          <p>National runner-up in Table Tennis.</p>
+        </article>
+        <article class="card ach-card interactive-card">
+          <h3>IEEE Student Branch · IIIT Lucknow</h3>
+          <p><strong>Founding Member</strong>, helping establish the chapter and student technical community.</p>
+        </article>
+        <article class="card ach-card interactive-card">
+          <h3>Eifer Sports Society · IIIT Lucknow</h3>
+          <p>Active member; organized and managed <strong>3 college-level Table Tennis events</strong>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap spread">
+      <span>Ranveer Hajari · Beed, Maharashtra, India · <a href="tel:+917020240416">+91 7020240416</a></span>
+      <span><a href="mailto:ranveerhajariwork@gmail.com">ranveerhajariwork@gmail.com</a> · <a href="https://github.com/ihavean-idea" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/ranveer-hajari/" target="_blank" rel="noopener">LinkedIn</a> · Press <code>⌘K</code> for quick nav</span>
+    </div>
+  </footer>
+
+  <!-- Command Palette Modal -->
+  <div id="cmdOverlay" class="cmd-overlay" hidden>
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Command palette">
+      <input id="cmdInput" type="search" placeholder="Jump to section, open link, copy email, toggle theme…" autocomplete="off">
+      <ul id="cmdList" class="cmd-list"></ul>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
