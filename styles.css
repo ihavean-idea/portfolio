@@ -604,6 +604,7 @@ h3 { font-size: 19px; letter-spacing: -0.02em; margin: 0; color: var(--brand); }
 
 /* Skills & Achievements */
 .skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.skill-card-wide { grid-column: span 2; }
 .skill-card h3 { font-size: 15px; margin-bottom: 12px; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tags span {
@@ -715,6 +716,7 @@ h3 { font-size: 19px; letter-spacing: -0.02em; margin: 0; color: var(--brand); }
   .hero-grid { grid-template-columns: 1fr; padding-top: 38px; }
   .highlights { grid-template-columns: repeat(2, 1fr); }
   .project-grid, .skills-grid, .ach-grid { grid-template-columns: 1fr; }
+  .skill-card-wide { grid-column: span 1; }
   .pr-item { grid-template-columns: 82px minmax(0, 1fr); }
   .pr-date { grid-column: 2; }
   .nav-links a:not(.nav-cta) { display: none; }
